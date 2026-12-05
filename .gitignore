@@ -1,0 +1,23 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Local configuration
+config.R
+.Renviron
+
+# Original and intermediate datasets
+*.rds
+*.RDS
+*.xlsx
+*.xls
+*.csv
+*.parquet
+
+# Local data and output directories
+data/
+dados/
+outputs/
+figuras/
