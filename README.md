@@ -14,9 +14,7 @@ The study was developed within the framework of a technical cooperation agreemen
 
 The starting point was a list of establishments identified as data centers by Cetic.br|NIC.br. The methodology underlying this list is described in:
 
-Brandão, R., & Lins, L. M. (2025). Data centers no Brasil: mapeamento da infraestrutura digital no Brasil, notas para um estudo sobre data centers. *Panorama Setorial da Internet, 17*(4), 1–20.
-
-[Original publication](https://www.cetic.br/pt/publicacao/ano-xvii-n-4-data-centersno-brasil/)
+Brandão, R., & Lins, L. M. (2025). [Data centers no Brasil: mapeamento da infraestrutura digital no Brasil, notas para um estudo sobre data centers](https://cetic.br/pt/publicacao/ano-xvii-n-4-data-centers-no-brasil/). *Panorama Setorial da Internet, 17*(4), 1–20.
 
 The initial list was linked to identified microdata from the Brazilian Annual Social Information Report (Relação Anual de Informações Sociais — RAIS), covering the period from 2015 to 2024.
 
